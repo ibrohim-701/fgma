@@ -1,0 +1,45 @@
+.Categories {
+    display: flex;
+    padding: 50px 30px;
+    background-color: #000000;
+    color: white;
+    margin-top: 50px;
+    justify-content: space-around;
+}
+
+.Categories p{
+    color: #47B486;
+}
+
+.Categories h2 {
+    font-size: 48px;
+}
+
+.div img {
+    width: 600px;
+    height: 420px;
+}
+
+.btns button {
+    width: 62px;
+    height: 62px;
+    border-radius: 50px;
+    color: #000000;
+
+}
+.btns {
+    display: flex;
+    gap: 24px;
+}
+
+.buy-now {
+    margin-top: 50px;
+    width: 171px;
+    height: 56px;
+    background-color: #47B486;
+    color: white;
+    border: 0px;
+}
+
+
+

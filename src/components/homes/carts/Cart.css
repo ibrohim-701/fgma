@@ -1,0 +1,60 @@
+.scn {
+    display: flex;
+    padding: 50px 35px ;
+    gap: 30px;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+   
+
+}
+.cart div{
+    position: relative;
+    inset: 0;
+    background-color: #F5F5F5;
+    width: 270px;
+    height: 250px;
+    
+     
+}
+.cart img {
+    align-items: center;
+    margin-top: 30px;
+}
+h2 {
+    font-size: 48px;
+}
+.btn {
+    width: 234px;
+    height: 56px;
+    text-align: center;
+    background-color: #DB4444;
+    cursor: pointer;
+    color: white;
+    border: 0px;
+    margin-left: 500px;
+}
+
+.text-img {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    color: black;
+}
+
+
+.add-btn {
+    background-color: black;
+    color: white;
+    width: 270px;
+    height: 41px;
+    cursor: pointer;
+
+    position: absolute;
+    bottom: -1px; 
+    left: 0;
+    transition: 0.3s;
+    
+    
+}
+

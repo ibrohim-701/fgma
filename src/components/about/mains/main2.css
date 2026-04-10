@@ -1,0 +1,7 @@
+.img-and-card {
+    display: flex;
+    padding: 50px 80px;
+    justify-content: space-around;
+    align-items: center;
+    text-align: center;
+}
